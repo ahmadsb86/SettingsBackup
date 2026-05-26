@@ -1,0 +1,57 @@
+{
+  "editor.fontSize": 22,
+  "editor.fontFamily": "\"Fira Code Light\", \"Monoid\", \"JetBrainsMono Nerd Font Mono\"",
+  "workbench.colorTheme": "Bearded Theme Coffee",
+  "code-runner.executorMap": {
+    // "cpp": "cls && cd $dir && g++ $fileName -o \"C:\\Users\\ahmad\\OneDrive\\Desktop\\Coding\\IO\\bin\\$fileNameWithoutExt\" && C:\\Users\\ahmad\\OneDrive\\Desktop\\Coding\\IO\\bin\\$fileNameWithoutExt <C:\\Users\\ahmad\\OneDrive\\Desktop\\Coding\\IO\\input.txt> C:\\Users\\ahmad\\OneDrive\\Desktop\\Coding\\IO\\output.txt",
+    "cpp": "cls && cd $dir && g++ $fileName -o \"C:\\Users\\ahmad\\Documents\\CPP-IO\\bin\\$fileNameWithoutExt\" && C:\\Users\\ahmad\\Documents\\CPP-IO\\bin\\$fileNameWithoutExt <C:\\Users\\ahmad\\Documents\\CPP-IO\\input.txt> C:\\Users\\ahmad\\Documents\\CPP-IO\\output.txt"
+    // "cpp": "cls && cd $dir && g++ $fileName -o \"C:\\Users\\ahmad\\Desktop\\Coding\\!Workspace\\bin\\$fileNameWithoutExt\" && C:\\Users\\ahmad\\Desktop\\Coding\\!Workspace\\bin\\$fileNameWithoutExt <C:\\Users\\ahmad\\Desktop\\Coding\\!Workspace\\input.txt> C:\\Users\\ahmad\\Desktop\\Coding\\!Workspace\\output.txt"
+  },
+  "code-runner.runInTerminal": true,
+  "code-runner.clearPreviousOutput": true,
+  "code-runner.saveFileBeforeRun": true,
+  "terminal.integrated.defaultProfile.windows": "Command Prompt",
+  "C_Cpp.autocomplete": "Disabled",
+  "editor.cursorBlinking": "expand",
+  "editor.minimap.enabled": false,
+  "security.workspace.trust.untrustedFiles": "open",
+  "terminal.integrated.fontFamily": "\"Fira Code Light\", \"Monoid\"",
+  "workbench.iconTheme": "material-icon-theme",
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.formatOnSave": true,
+  "prettier.jsxSingleQuote": true,
+  "prettier.resolveGlobalModules": true,
+  "explorer.compactFolders": false,
+  "editor.suggest.showDeprecated": false,
+  "editor.suggest.showEvents": false,
+  "editor.suggest.showIcons": false,
+  "prettier.ignorePath": "\"C:\\Users\\ahmad\\Desktop\\Coding\\!Workspace\\.prettierignore\"",
+  "[mdx]": {
+    "editor.formatOnSave": false
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "C_Cpp.formatting": "vcFormat",
+  "terminal.integrated.env.windows": {},
+  "console-ninja.featureSet": "Community",
+  "hexeditor.columnWidth": 16,
+  "hexeditor.showDecodedText": true,
+  "hexeditor.defaultEndianness": "little",
+  "hexeditor.inspectorType": "aside",
+  "breadcrumbs.enabled": false,
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false
+  },
+  "editor.cursorSmoothCaretAnimation": "on",
+  "settingsSync.ignoredSettings": [],
+  "editor.guides.indentation": false,
+  "claudeCode.preferredLocation": "panel",
+  "terminal.integrated.cursorStyle": "line",
+"terminal.integrated.cursorBlinking": true
+}
